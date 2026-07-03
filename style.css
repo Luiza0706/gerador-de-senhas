@@ -2,10 +2,10 @@
 
 :root{
     --branco: white;
-    --cor-de-fundo: #5B0F8D;
-    --fundo-senha: #A785BC;
-    --fundo-texto: #A785BC;
-    --borda: #E82323;
+    --cor-de-fundo: #cf6b13;
+    --fundo-senha: #f69f22;
+    --fundo-texto: #f69f22;
+    --borda: #fbca47;
     --roboto: 'Roboto', sans-serif;
     --roboto-mono: 'Roboto Mono', monospace;
 }
